@@ -91,6 +91,11 @@ Explore Generated Workflows
 
 Once you have specified the domain, inputs, outputs, constraints, and search parameters, Workflomics will generate a list of candidate workflows that meet your criteria. You can then explore these workflows to identify the most promising options for your research.
 
+.. note::
+   If no solutions are found for a given specification, try a different configuration
+   (e.g., change maximum workflow length, expected inputs/outputs, or remove constraints).
+   You may also consider using a non-executable domain to troubleshoot the issue.
+
 Workflow structure
 ------------------
 
